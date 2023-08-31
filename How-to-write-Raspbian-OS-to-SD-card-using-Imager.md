@@ -32,4 +32,6 @@ _This guide uses Raspberry Pi Imager v1.7.5.  It should be similar or identical 
 
 ## 6. Congratulations!  Place SD in the Pi after the write finishes!
 
+<a href="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/wiki/Guide:-How-to-setup-a-community-ADS-B-Feeder-Receiver">REturn to the Guide and install ADS-B software!<a/>
+
 <img src="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/blob/main/wiki-images/pi-sd-card.png" />
