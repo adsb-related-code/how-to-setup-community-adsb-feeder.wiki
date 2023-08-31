@@ -30,7 +30,7 @@ Once the SD card is ready, get the Pi up and running:
 
 - Find the IP address of the Pi
 
-[How to find IP of Pi](https://www.raspberrypi.com/documentation/computers/remote-access.html#introduction-to-remote-access)
+LINK: [How to find IP of Pi](https://www.raspberrypi.com/documentation/computers/remote-access.html#introduction-to-remote-access)
 
     ping raspberrypi.local
 
