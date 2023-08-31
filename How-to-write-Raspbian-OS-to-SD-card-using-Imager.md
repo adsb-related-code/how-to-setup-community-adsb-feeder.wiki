@@ -1,6 +1,8 @@
 **Use the Raspberry Pi Imager to install Raspberry Pi OS Lite to the SD card:**
 
-Link:  <a href="https://www.raspberrypi.com/documentation/computers/getting-started.html#using-raspberry-pi-imager" target="_blank">Raspberry Pi Imager<a/>
+Link:  <a href="https://www.raspberrypi.com/documentation/computers/getting-started.html#using-raspberry-pi-imager" target="_blank">Official Raspberry Pi Imager<a/>
+
+_This guide uses Raspberry Pi Imager v1.7.5.  It should be similar or identical for other versions._
 
 ## 1. Place the SD card in your SD card reader (use MicroSD to SD Card adapter if needed)
 ## 2. Run the Imager software
