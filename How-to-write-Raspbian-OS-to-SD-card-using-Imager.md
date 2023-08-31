@@ -29,3 +29,7 @@ _This guide uses Raspberry Pi Imager v1.7.5.  It should be similar or identical 
 ## 5. Start the write process
 
 <img src="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/blob/main/wiki-images/raspi-imager-write-os-4.png" />
+
+## 6. Congratulations!  Place SD in the Pi after the write finishes!
+
+<img src="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/blob/main/wiki-images/pi-sd-card.png" />
