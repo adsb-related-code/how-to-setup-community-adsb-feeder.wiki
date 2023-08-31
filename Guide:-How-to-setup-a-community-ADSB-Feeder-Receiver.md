@@ -47,7 +47,7 @@ Once the SD card is ready, get the Pi up and running:
 
 LINK: <a href="https://www.raspberrypi.com/documentation/computers/remote-access.html#introduction-to-remote-access" target="_blank">Raspbian Guide for Pi IP<a/>
 
-Example using ping output with mDNS from LAN PC:
+Example using ping output with mDNS from any PC connected to the same local network:
 
     ping raspberrypi.local
 
