@@ -47,6 +47,8 @@ Once the SD card is ready, get the Pi up and running:
 
 LINK: <a href="https://www.raspberrypi.com/documentation/computers/remote-access.html#introduction-to-remote-access" target="_blank">Raspbian Guide for Pi IP<a/>
 
+Example using ping output with mDNS from LAN PC:
+
     ping raspberrypi.local
 
     PING raspberrypi.local (xxx.xxx.xxx.xxx) 56(84) bytes of data.
