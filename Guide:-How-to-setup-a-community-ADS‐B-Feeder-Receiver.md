@@ -6,6 +6,19 @@
 - Join our Discord community if you have any questions: https://discord.gg/jfVRF2XRwF
 
 
+
+**NOTICE: If you already have a flight feeder setup that outputs BEAST data, you can add the [adsb.fi](https://adsb.fi/) feed software to your setup using the instructions below.**
+
+[Client Installer link](https://github.com/adsbfi/adsb-fi-scripts)
+
+Command Line:
+
+    curl -L -o /tmp/feed.sh https://adsb.fi/feed.sh
+    sudo bash /tmp/feed.sh
+
+
+<h2> Read below to start from Raspbian. </h2>
+
 ## 1. Write Raspberry Pi OS Lite / Raspbian Lite image to the SD card
 
 This guide also works with other Raspberry Pi OS images, but there is really no need for a full desktop interface.
