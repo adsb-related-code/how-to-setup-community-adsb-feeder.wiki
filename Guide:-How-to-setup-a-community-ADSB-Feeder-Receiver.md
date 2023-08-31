@@ -23,7 +23,7 @@ Command Line:
 
 This guide also works with other Raspberry Pi OS images.  There is no need to install a Desktop GUI.
 
-<a href="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/wiki/How-to-write-Raspbian-OS-to-SD-card-using-Imager">**Guide with photos**<a/>
+<a href="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/wiki/How-to-write-Raspbian-OS-to-SD-card-using-Imager" target="_blank">**Guide with photos**<a/>
 
 Use the Raspberry Pi Imager to install Raspberry Pi OS Lite to the SD card:
 - https://www.raspberrypi.com/documentation/computers/getting-started.html#using-raspberry-pi-imager
