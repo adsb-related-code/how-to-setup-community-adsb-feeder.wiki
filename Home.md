@@ -23,8 +23,11 @@ Use the Raspberry Pi Imager to install Raspberry Pi OS Lite to the SD card:
 - Start the write process
 
 Once the SD card is ready, get the Pi up and running:
-![place sd card in pi](https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/blob/main/wiki-images/pi-sd-card.png?raw=true)
+
 - Place the SD card in the Pi, power up the system and wait few minutes for it to start up
+
+<img src="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/blob/main/wiki-images/pi-sd-card.png?raw=true" width="100px" alt="place sd card in pi" />
+
 - Find the IP address of the Pi (https://www.raspberrypi.com/documentation/computers/remote-access.html#introduction-to-remote-access)
 - Connect using an SSH client and log in with the credentials configured above, see the following links depending on your operating system:
 - https://www.raspberrypi.com/documentation/computers/remote-access.html#secure-shell-from-windows-10
