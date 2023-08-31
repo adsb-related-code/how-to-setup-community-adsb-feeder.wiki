@@ -2,14 +2,28 @@
 
 Link:  <a href="https://www.raspberrypi.com/documentation/computers/getting-started.html#using-raspberry-pi-imager" target="_blank">Raspberry Pi Imager<a/>
 
-- Place the SD card in your SD card reader (use MicroSD to SD Card adapter if needed)
-- Run the Imager software
+## 1. Place the SD card in your SD card reader (use MicroSD to SD Card adapter if needed)
+## 2. Run the Imager software
+
+<img src="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/blob/main/wiki-images/raspi-imager-1.png" />
+
+## 3. Select Raspberry Pi OS Lite 32-bit under "Raspberry Pi OS (Other)"
+
+<img src="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/blob/main/wiki-images/raspi-imager-choose-os-2.png" />
+
+### 3a. Click the GEAR ICON and these steps for easier setup
+
+<img src="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/blob/main/wiki-images/click-gear-icon.png" />
+
+1. Enable SSH access to manage your Pi over network
+2. Add an user account and password
+3. Configure Wi-Fi (if you want to use that)
 
 
-- Select Raspberry Pi OS Lite under "Raspberry Pi OS (Other)"
-- Click the gear icon
-- Enable SSH access to manage your Pi over network
-- Add an user account and password
-- Configure Wi-Fi if you want to use that
-- Click save and choose your SD card as the storage
-- Start the write process
+## 4. Click save and choose your SD card as the storage
+
+<img src="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/blob/main/wiki-images/raspi-imager-choose-storage-3.png" />
+
+## 5. Start the write process
+
+<img src="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/blob/main/wiki-images/raspi-imager-write-os-4.png" />
