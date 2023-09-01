@@ -4,7 +4,7 @@ It's been at times hard dealing with the trolls, but banning and ejecting those 
 
 To be clear, there has only been ~10 total bans of actual idiots, some were given multiple chances to course correct.   It was a small group and they were at times very vocal in causing problems.  Everyone behind the scenes and in this Discord seem to live rent free in thier minds.  Take comfort in our efforts to create a welcoming place for real aviation enthusiasts. 
 
-We're going to grow to be the top ADS-B tracking site there is!  We need your help to do it!
+We're going to grow to be the top ADS-B tracking group and network there is!  We need your help to do it!
 
 With hard work instead of discord/forum/chat/social media drama comes PARTNERSHIPS that move the community and our efforts forward without trolls and zealotry!
 
