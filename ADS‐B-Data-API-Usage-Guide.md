@@ -41,4 +41,4 @@ The ADS-B Community Data API lives at https://api.adsb.one. Use the table below 
 ```  
 
 ## Rate Limiting
-The ADSB One API is rate limited to 1 request per second.
+The ADS-B Community API is rate limited to 1 request per second.
