@@ -10,7 +10,7 @@ With dedicated work instead of constant discord/forum/chat/social media drama co
 
 We have combined efforts to bring you an API that you can use once a second as a drop in replacement for the ADSBexchange Rapid API v2.
 
-All we ask is that you spread the word and feed data from your feeders!  For now the API does not require a feeder, but if you use and don't give back - that's simply uncool.  You aren't uncool, are you?
+All we ask is that you spread the word and feed data from your recievers!  At this time the API does not require a feeder, but if you use and don't give back - that's simply uncool.  You aren't uncool, are you?
 
 Send Data:  https://github.com/adsbfi/adsb-fi-scripts
 
