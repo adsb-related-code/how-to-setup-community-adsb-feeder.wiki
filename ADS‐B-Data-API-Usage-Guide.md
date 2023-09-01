@@ -6,7 +6,7 @@ To be clear, there has only been ~10 total bans of actual idiots, some were give
 
 We're going to grow to be the top ADS-B tracking group and network there is!  We need your help to do it!
 
-With hard work instead of discord/forum/chat/social media drama comes PARTNERSHIPS that move the community and our efforts forward without trolls and zealotry!
+With dedicated work instead of constant discord/forum/chat/social media drama comes PARTNERSHIPS that move the community forward without the need for trolls and zealotry!
 
 We have combined efforts to bring you an API that you can use once a second as a drop in replacement for the ADSBexchange RAPID API.
 
