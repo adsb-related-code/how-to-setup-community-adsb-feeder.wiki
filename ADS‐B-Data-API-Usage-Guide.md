@@ -1,14 +1,14 @@
 # Thanks to everyone for supporting all the things we are building and trying to do over the last few months!
 
-It's been at times hard dealing with the trolls, but banning and ejecting those few has been more than worth it.  We're not interested in zealotry, falsehoods, or comical agendas.  We are aviation enthusiasts first and foremost.  
+It's been at times hard dealing with the trolls, but banning and ejecting those few has been more than worth it.  We're not interested in zealotry, falsehoods, or comical agendas.  We are aviation enthusiasts first and foremost.  We're determined and dedicated to create sustainable long term network.
 
-To be clear, there has only been ~10 total bans of actual idiots, some were given multiple chances to course correct.   It was a small group and they were at times very vocal in causing problems.  Everyone behind the scenes and in this Discord seem to live rent free in thier minds.  Take comfort in our efforts to create a welcoming place for real aviation enthusiasts. 
+To be clear, there has only been ~10 total bans from our Discord, some were given multiple chances to course correct.  It was a small group and they were very vocal in causing problems while offering no solutions.  Everyone behind the scenes and in this Discord lives rent free in their heads.  Take comfort that our efforts to create a welcoming place for real aviation enthusiasts were successful.
 
-We're going to grow to be the top ADS-B tracking group and network there is!  We need your help to do it!
+Our goal is to be the top ADS-B tracking group and network there is!  We need your help to do it!
 
 With dedicated work instead of constant discord/forum/chat/social media drama comes PARTNERSHIPS that move the community forward without the need for trolls and zealotry!
 
-We have combined efforts to bring you an API that you can use once a second as a drop in replacement for the ADSBexchange RAPID API.
+We have combined efforts to bring you an API that you can use once a second as a drop in replacement for the ADSBexchange Rapid API v2.
 
 All we ask is that you spread the word and feed data from your feeders!  For now the API does not require a feeder, but if you use and don't give back - that's simply uncool.  You aren't uncool, are you?
 
@@ -16,7 +16,7 @@ Send Data:  https://github.com/adsbfi/adsb-fi-scripts
 
 # ADS-B Community API
 
-The ADS-B Community Data API lives at https://api.adsb.one. Use the table below for endpoints. To make switching easy, all responses conform to the ADSBExchange v2 API. 
+The ADS-B Community Data API lives at https://api.adsb.one. Use the table below for endpoints. To make switching easy, all responses conform to the ADSBExchange API v2. 
 
 # Endpoints
 **NOTE**: Replace `[var]` with your value. Do not include the brackets in your API call.
