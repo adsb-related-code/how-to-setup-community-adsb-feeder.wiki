@@ -1,4 +1,4 @@
-When your entire code base is based on forks of opensource projects you didn't contribute to and you complain when people fork and improve.
+Having an entire code base of forked opensource projects you didn't contribute to and you complain when people fork a wiki and improve.
 
 derp derp trolls is stoooooopids
 
