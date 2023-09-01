@@ -1,6 +1,6 @@
-**Thanks to everyone for supporting all the things we are building and trying to do over the last few months! **
+# Thanks to everyone for supporting all the things we are building and trying to do over the last few months!
 
-I know it's been at times hard dealing with the trolls, but I think banning and ejecting those few has been more than worth it.  We're not interested in zealotry, falsehoods, or comical agendas.  We are aviation enthusiasts first and foremost.  
+It's been at times hard dealing with the trolls, but banning and ejecting those few has been more than worth it.  We're not interested in zealotry, falsehoods, or comical agendas.  We are aviation enthusiasts first and foremost.  
 
 To be clear, there has only been ~10 total bans of actual idiots, some were given multiple chances to course correct.   It was a small group and they were at times very vocal in causing problems.  Everyone behind the scenes and in this Discord seem to live rent free in thier minds.  Take comfort in our efforts to create a welcoming place for real aviation enthusiasts. 
 
