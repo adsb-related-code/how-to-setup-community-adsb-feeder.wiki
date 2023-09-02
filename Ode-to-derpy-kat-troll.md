@@ -1,4 +1,4 @@
-When you complain when people fork a wiki to improve/correct ignorance and your entire code base is forked opensource projects you didn't contribute to.
+When you complain when people fork a wiki to improve/correct ignorance and your entire code base is forked opensource projects you didn't contribute to
 
 derp derp trolls is stoooooopids
 
