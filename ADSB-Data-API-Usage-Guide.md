@@ -1,4 +1,4 @@
-## Some words on making all this possible
+# Some words
 
 **Thanks to everyone for supporting all the things we are building and trying to do over the last few months!**
 
