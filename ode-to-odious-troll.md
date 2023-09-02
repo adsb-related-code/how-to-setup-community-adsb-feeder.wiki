@@ -1,6 +1,6 @@
 When you complain about people forking a wiki to improve/correct ignorance and your entire code base is forked opensource projects you didn't contribute to
 
-derp derp trolls is stoooooopids
+derp derp troll skill
 
 immortalized in quotes is the way
 
