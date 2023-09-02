@@ -9,5 +9,5 @@ Existing Feeder (SSH/CLI)
 
 2. <a href="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/wiki/ADSB-Data-API-Usage-Guide">ADS-B API Guide</a>
 
-Lastly: <a href="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/wiki/ode-to-odious-troll">an Ode to a troll</a>
+Lastly: <a href="https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/wiki/ode-to-odious-troll">an ode to a troll</a>
 
