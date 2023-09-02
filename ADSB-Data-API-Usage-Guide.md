@@ -6,7 +6,7 @@ To be clear, there has only been ~10 total bans from our Discord, some were give
 
 Our goal is to be the top ADS-B tracking group and network there is!  We need your help to do it!
 
-With dedicated work instead of constant discord/forum/chat/social media drama comes PARTNERSHIPS that move the community forward without the need for trolls and zealotry!
+Dedicated work instead of constant discord/forum/chat/social media drama allows PARTNERSHIPS that move the community forward without the trolls and zealotry!
 
 We have combined efforts to bring you an API that you can use once a second as a drop in replacement for the ADSBexchange Rapid API v2.
 
