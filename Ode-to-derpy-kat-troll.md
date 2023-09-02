@@ -1,7 +1,9 @@
-Having an entire code base of forked opensource projects you didn't contribute to and you complain when people fork a wiki and improve.
+When you complain when people fork a wiki to improve and your entire code base is forked opensource projects you didn't contribute to.
 
 derp derp trolls is stoooooopids
 
 immortalized in quotes is the way
+
+back to IRC with ye troll
 
 ![kat troll is stooopid](https://github.com/adsb-related-code/how-to-setup-community-adsb-feeder/blob/main/wiki-images/ode-kat-troll.png?raw=true)
