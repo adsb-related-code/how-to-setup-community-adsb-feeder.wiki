@@ -1,4 +1,6 @@
-## Thanks to everyone for supporting all the things we are building and trying to do over the last few months!
+## Some words on making all this possible
+
+**Thanks to everyone for supporting all the things we are building and trying to do over the last few months!**
 
 It's been hard dealing with the trolls, but banning and ejecting those few has been more than worth it. We're not interested in zealotry, falsehoods, or comical agendas. We are aviation enthusiasts first and foremost. We're determined and dedicated to create a sustainable long term network. Unlike others we not doing this for Internet fame, fan clubs, or private jet money; we do this because we have a passion for it.
 
