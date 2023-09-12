@@ -7,14 +7,9 @@
 
 
 
-**NOTICE: If you already have a flight feeder setup that outputs BEAST data, you can add the [adsb.fi](https://adsb.fi/) feed software to your setup using the instructions below.**
+**NOTICE: If you already have a flight feeder setup that outputs BEAST data, you can add the [airplanms.live](https://airplanes.live/) feed software to your setup using the instructions below.**
 
-[Client Installer link](https://github.com/adsbfi/adsb-fi-scripts)
-
-Command Line:
-
-    curl -L -o /tmp/feed.sh https://adsb.fi/feed.sh
-    sudo bash /tmp/feed.sh
+[Client Installer link](https://github.com/airplanes-live/feed)
 
 
 <h2> Read below to start from Raspbian. </h2>
@@ -67,9 +62,9 @@ To reduce disk writes to the SD card, it is advisable to remove rsyslog as it is
 #### Using a different system like a laptop with Ubuntu or pi24 image
 
 - The imaging part, booting the system and connecting via SSH depends on the system
-- Feeding sites besides adsb.fi using a laptop is more complicated and is not described here
+- Feeding sites besides airplanes.live using a laptop is more complicated and is not described here
 - graphs1090 and most other feeder utilities should work on all Debian based Linux systems (for example Ubuntu)
-- The scripts for installing readsb and feeding adsb.fi should work on CentOS as well
+- The scripts for installing readsb and feeding airplanes.live should work on CentOS as well
 
 
 ## 2. Decoder to talk to the SDR (readsb and dump1090 are commonly used decoders)
